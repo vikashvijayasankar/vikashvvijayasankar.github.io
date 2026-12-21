@@ -1,17 +1,12 @@
-VIKASH V — THE CREATIVE JOURNAL
+VIKASH V — DESIGN NOTES BLOG
 
-Open index.html in a browser to preview the website.
+Upload index.html to the ROOT of your GitHub Pages repository, replacing the old index.html.
 
-Included:
-- Responsive editorial-style blog homepage
-- Category filters and live search
-- Eight sample articles with a read-article modal
-- About section and contact links
-- Newsletter form UI (connect to an email service before collecting subscribers)
+The blog has three categories:
+- Branding: Global identity/collateral and PICKS packaging
+- Posters: poster section for film/entertainment work
+- Render sessions: Blender still life, comic book, speaker and Superman fan room
 
-To customise:
-- Edit the `articles` array near the bottom of index.html to change article titles, categories, dates, summaries and body text.
-- Replace the CSS-generated abstract article covers with your own project images if desired.
-- Update the portfolio and email links in the footer.
+Images for branding and Blender render entries are linked from your original Framer CDN assets. The poster panels are clearly marked editorial placeholders because the original poster image files were not available in the supplied portfolio content. Replace those poster panels with your original poster images when you have them.
 
-This is a standalone front-end starter. It does not include a CMS, hosting, database, or working email subscription backend.
+The site is static HTML/CSS/JS and works on GitHub Pages. It uses Google Fonts and remote Framer image URLs, so internet access is needed for those assets.
